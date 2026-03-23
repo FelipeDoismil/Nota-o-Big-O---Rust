@@ -1,0 +1,88 @@
+  Compiling rust v0.1.0 (C:\Users\Felipe2000\Documents\Programando\rust\big_o_rust)
+warning: variable `A` should have a snake case name
+ --> src\produto_de_matrizes.rs:5:28
+  |
+5 | pub fn produto_de_matrizes(A: Vec<Vec<i32>>, B: Vec<Vec<i32>>, n: usize) -> Vec<Vec<i32>> {
+  |                            ^ help: convert the identifier to snake case: `a`
+  |
+  = note: `#[warn(non_snake_case)]` (part of `#[warn(nonstandard_style)]`) on by default
+
+warning: variable `B` should have a snake case name
+ --> src\produto_de_matrizes.rs:5:46
+  |
+5 | pub fn produto_de_matrizes(A: Vec<Vec<i32>>, B: Vec<Vec<i32>>, n: usize) -> Vec<Vec<i32>> {
+  |                                              ^ help: convert the identifier to snake case: `b`
+
+warning: variable `C` should have a snake case name
+ --> src\produto_de_matrizes.rs:6:13
+  |
+6 |     let mut C = vec![vec![0; n]; n];
+  |             ^ help: convert the identifier to snake case (notice the capitalization): `c`
+
+warning: `rust` (bin "rust") generated 3 warnings
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.81s
+     Running `C:\Users\Felipe2000\Documents\Programando\rust\big_o_rust\target\debug\rust.exe`
+Testando os algoritimos
+--- verificar_primeiro ---
+Some(10)
+
+--- somar_lista ---
+150
+
+--- fibonacci_recursivo ---
+5
+
+--- ordenacao_bolha ---
+()
+
+--- merge_sort ---
+[1, 2, 3, 5, 8]
+
+--- busca_binaria ---
+Some(2)
+
+--- pares_com_soma ---
+10 + 40 = 50
+20 + 30 = 50
+()
+
+--- imprimir_pares_e_pares ---
+10
+20
+30
+40
+50
+(10, 10)
+(10, 20)
+(10, 30)
+(10, 40)
+(10, 50)
+(20, 10)
+(20, 20)
+(20, 30)
+(20, 40)
+(20, 50)
+(30, 10)
+(30, 20)
+(30, 30)
+(30, 40)
+(30, 50)
+(40, 10)
+(40, 20)
+(40, 30)
+(40, 40)
+(40, 50)
+(50, 10)
+(50, 20)
+(50, 30)
+(50, 40)
+(50, 50)
+
+--- potencias_de_dois ---
+1
+2
+4
+
+--- produto_de_matrizes ---
+[[19, 22], [43, 50]]
+Fim
